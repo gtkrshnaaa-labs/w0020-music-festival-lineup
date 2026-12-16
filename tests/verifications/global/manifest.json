@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T12:40:32.112592Z",
+  "updated_at": "2026-12-16T21:59:29.045248Z",
   "project": "Electric Orchard Music Festival",
   "packages": [
     {
       "id": "task-002-music-festival-lineup",
       "path": "tasks/task-002-music-festival-lineup",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "234c616ac577ff223ad235698c91e717dc77e01ba3954a6b6922f92b20058a89"
+      "seal": "1de1e32d93daea01148dcbfa8d0294541f3127e094e83ce9414f019a1c1caf36"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "73a4a018aa1f70c98802248a929b46bf66441ec000d59fd68e2bd7343992dd47"
+  "seal": "2d3ed840691c137b301a7064a6369c555794af604b34ea6de6ecbab0bd3a15b8"
 }
