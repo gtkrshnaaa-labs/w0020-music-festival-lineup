@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tickets | Electric Orchard</title>
+    <meta name="description" content="Design stock music festival site with artist lineup, stage schedule, lineup tray, journal, and ticket information." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700;900&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="tickets" data-nav="tickets">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Weekend tickets</p>
+        <h1>One weekend ticket, three days, no tiers.</h1>
+        <p class="lede">All tickets cover all three days and both stages, including the late tent and the shuttle bus.</p>
+      </section>
+      <section class="section info-section" aria-label="Tickets">
+        <div class="info-block">
+          <h2>Ticket options</h2>
+          <p>We keep pricing simple and never charge extra for the late tent.</p>
+          <div class="info-cards"><article class="info-card"><h3>Weekend ticket</h3><p>Three days including late tent and shuttle.</p></article><article class="info-card"><h3>Local resident</h3><p>Discounted weekend ticket for local postcodes.</p></article><article class="info-card"><h3>Under 12s</h3><p>Free with a full-paying adult.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Arrival and shuttle</h2>
+          <p>The station shuttle runs every twenty minutes from midday until one in the morning each night.</p>
+          <ul class="info-list"><li>Gates open 12:00 Friday</li><li>Last shuttle leaves site at 01:00</li><li>Refillable water stations across the site</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>What to bring</h2>
+          <p>Bring a refillable bottle, a rain layer, sun cream, and a small bag. No glass, no open fires, and no dogs except assistance dogs.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
