@@ -14,77 +14,55 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700;900&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/site.css" />
   </head>
   <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Independent music festival</p>
-            <h1 id="hero-title">Three stages in the orchard meadow.</h1>
-            <p class="lede">Electric Orchard is a small independent festival with no barriers between genres: eight headline acts across three days, late sets in the barn tent, and real cider from the farm next door.</p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="pages/artists.html">Meet the lineup</a>
-              <a class="btn btn--ghost" href="pages/schedule.html">See the schedule</a>
-            </div>
-          </div>
-          <div class="hero__media" style="--tint: #1c1633">
-            <img src="assets/images/items/velvet-antenna.png" alt="Velvet Antenna" width="720" height="720" decoding="async" />
-            <span class="badge">Friday headliner</span>
-          </div>
+        <main id="main-content" class="page-main" tabindex="-1">
+      <section class="fe-poster" aria-labelledby="hero-title">
+        <div class="fe-poster__copy">
+          <p class="eyebrow">Independent music festival</p>
+          <h1 id="hero-title">Three stages in the orchard meadow.</h1>
+          <p class="lede">Electric Orchard is a small independent festival with no barriers between genres: eight headline acts across three days, late sets in the barn tent, and real cider from the farm next door.</p>
+          <div class="hero__actions"><a class="btn btn--primary" href="pages/artists.html">Meet the lineup</a><a class="btn btn--ghost" href="pages/schedule.html">See the schedule</a></div>
+          <span class="fe-sticker fe-sticker--date">17-19 JUL<br />2027</span>
+          <span class="fe-sticker fe-sticker--where">Orchard Farm</span>
         </div>
+        <figure class="fe-poster__figure" style="--tint: #1c1633">
+          <img src="assets/images/items/velvet-antenna.png" alt="Velvet Antenna" width="720" height="720" decoding="async" />
+          <figcaption><strong>Velvet Antenna</strong><span>Friday headliner</span></figcaption>
+        </figure>
       </section>
-
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Featured</p>
-            <h2 id="featured-title">Start with three Electric Orchard picks.</h2>
-          </div>
-          <a class="text-link" href="pages/artists.html">View all</a>
-        </div>
+      <section class="fe-stages" aria-labelledby="fe-stages-title">
+        <h2 id="fe-stages-title" class="sr-only">Stages</h2>
+        <a href="pages/schedule.html" class="fe-stage fe-stage--main"><span>Main stage</span><strong>Velvet Antenna / Signal Kite</strong><em>Fri + Sun headline</em></a>
+        <a href="pages/schedule.html" class="fe-stage fe-stage--grove"><span>Grove stage</span><strong>Static Bloom / Paper Lions / Moss Choir</strong><em>Afternoon into dusk</em></a>
+        <a href="pages/schedule.html" class="fe-stage fe-stage--late"><span>Late tent</span><strong>Night Fern / Okra Radio</strong><em>Until 02:00</em></a>
+      </section>
+      <section class="fe-lineup" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow">The lineup</p><h2 id="featured-title">Start with three Electric Orchard picks.</h2></div><a class="text-link" href="pages/artists.html">Full lineup</a></div>
         <div id="featured-grid" class="item-grid item-grid--three"></div>
       </section>
-
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the Electric Orchard list</p>
-            <h2 id="story-title">A festival small enough to walk in ten minutes.</h2>
-            <p>Electric Orchard is run by the same crew who built the farm sound system. Three stages sit in one meadow, so you never miss a set because of a long walk.</p>
-            <a class="text-link" href="pages/journal.html">Read festival notes</a>
-          </div>
-          <dl class="fact-row"><div><dt>Dates</dt><dd>17 to 19 July 2027</dd></div><div><dt>Stages</dt><dd>Main, Grove, Late Tent</dd></div><div><dt>Capacity</dt><dd>4,000 each day</dd></div></dl>
+      <section class="fe-map" aria-labelledby="fe-map-title">
+        <div class="fe-map__head"><p class="eyebrow">Site plan</p><h2 id="fe-map-title">One meadow, ten minutes across.</h2></div>
+        <div class="fe-map__grid">
+          <div class="fe-map__tile fe-map__tile--gate"><span>01</span><h3>Gates</h3><p>Shuttle drop-off and ticket scan</p></div>
+          <div class="fe-map__tile fe-map__tile--main"><span>02</span><h3>Main stage</h3><p>Open field, sunset facing</p></div>
+          <div class="fe-map__tile fe-map__tile--food"><span>03</span><h3>Food yard</h3><p>Three kitchens and orchard cider</p></div>
+          <div class="fe-map__tile fe-map__tile--late"><span>04</span><h3>Late tent</h3><p>Hay bale seating under canvas</p></div>
         </div>
       </section>
-
-      <section class="section" aria-labelledby="home-journal-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Festival journal</p>
-            <h2 id="home-journal-title">Notes from the orchard and the sound check.</h2>
-          </div>
-          <a class="text-link" href="pages/journal.html">Read all notes</a>
-        </div>
+      <section class="fe-journal" aria-labelledby="home-journal-title">
+        <div class="section-heading"><div><p class="eyebrow">Festival journal</p><h2 id="home-journal-title">Notes from the orchard and the sound check.</h2></div><a class="text-link" href="pages/journal.html">Read the zine</a></div>
         <div id="journal-preview" class="journal-preview"></div>
       </section>
-
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">Gates open Friday at noon.</h2>
-            <p>Bring a refillable bottle, a rain layer, and nothing else you would mind losing in the grass. The last shuttle leaves at one.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Dates</span><strong>17 to 19 July 2027</strong></div><div><span>Grounds</span><strong>Orchard Farm, South Road</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/tickets.html">Read ticket notes</a>
-          </div>
+      <section class="fe-tickets" aria-labelledby="visit-title">
+        <div class="fe-tickets__band">
+          <div><p class="eyebrow">Weekend tickets</p><h2 id="visit-title">Gates open Friday at noon.</h2><p>Bring a refillable bottle, a rain layer, and nothing else you would mind losing in the grass. The last shuttle leaves at one.</p></div>
+          <div class="fe-tickets__meta"><div><span>Dates</span><strong>17 to 19 July 2027</strong></div><div><span>Grounds</span><strong>Orchard Farm, South Road</strong></div><a class="btn btn--primary btn--sm" href="pages/tickets.html">Read ticket notes</a></div>
         </div>
       </section>
     </main>
